@@ -87,9 +87,9 @@ npx -y @reworkdigital.io/rework-proof-mcp
 <p>
   <a href="mailto:support@reworkio.com"><img alt="Email support" src="https://img.shields.io/badge/support%40reworkio.com-7C3AED?style=flat-square"></a>
   <a href="https://reworkio.com/help/"><img alt="Help center" src="https://img.shields.io/badge/Help%20center-4C1D95?style=flat-square"></a>
-  <a href="https://www.youtube.com/@REWORK_Digital"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-4C1D95?style=flat-square&logo=youtube&logoColor=white"></a>
+  <a href="https://www.youtube.com/@reworkio"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-4C1D95?style=flat-square&logo=youtube&logoColor=white"></a>
   <a href="https://instagram.com/reworkio"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-4C1D95?style=flat-square&logo=instagram&logoColor=white"></a>
-  <a href="https://wellfound.com/company/reworkdigital"><img alt="Wellfound" src="https://img.shields.io/badge/Wellfound-4C1D95?style=flat-square&logo=wellfound&logoColor=white"></a>
+   <a href="https://x.com/reworkiox"><img alt="X" src="https://img.shields.io/badge/X-4C1D95?style=flat-square&logo=x&logoColor=white"></a>
 </p>
 
 <div align="center">
